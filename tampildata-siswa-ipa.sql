@@ -1,0 +1,1 @@
+select nama, jurusan from siswa where jurusan = 'IPA';
